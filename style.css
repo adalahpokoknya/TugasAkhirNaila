@@ -1,0 +1,260 @@
+* {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    font-family: "poppins";
+}
+
+body {
+    color: white;
+}
+
+nav {
+    background: rgba(0, 0, 0, 0.2);
+    position: fixed;
+    width: 100%;
+}
+
+.container-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px;
+    padding-inline: 40px;
+}
+
+.navbar-head {
+    color: rgb(255, 255, 255);
+}
+
+.navbar-text ul {
+    display: flex;
+    list-style-type: none;
+    gap: 25px;
+}
+
+.navbar-text a {
+    transition: all 0,3 ease;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+.navbar-text a:hover {
+    color: pink;
+}
+
+/* section */
+.s-1 {
+    /* background: linear-gradient(90deg, rgb(248, 171, 171), rgb(230, 66, 66)); */
+    /* background: linear-gradient(90deg, rgb(226, 116, 116), rgb(184, 17, 17)); */
+    /* background: linear-gradient(90deg, rgb(187, 79, 79), rgb(218, 107, 107)); */
+    /* background: linear-gradient(90deg, rgb(252, 175, 175), rgb(245, 155, 155)); */
+    /* background-color: #ffbbbb; */
+    background: linear-gradient(#ffbbbb77, #ffb3b3), url("https://i.pinimg.com/736x/8c/ff/e5/8cffe5dc3efc5fcc2174b4ca22c9bebe.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+.container-akun {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.teks {
+    align-items: center;
+    text-align: center;
+}
+
+/* akun */
+.akun {
+    display: flex;
+    /* flex-direction: column; */
+    /* background-color: rgb(218, 80, 80);
+    padding: 50px; */
+    gap: 40px;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    padding-top: 80px;
+    margin-inline-start: 100px;
+}
+
+.akun .pp {
+    background: rgb(182, 132, 132);
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    /* font-size: 20px; */
+}
+
+.akun-text {
+    padding: 12px;
+    border-radius: 20px;
+}
+
+.akun-head {
+    font-size: 30px;
+}
+
+.akun-p {
+    font-size: 25px;
+}
+
+/* section 2 */
+.s-2 {
+    height: auto;
+    background-color: #ff7e7e;
+}
+
+.judul {
+    text-align: center;
+    padding-top: 40px;
+}
+
+.card-box {
+    padding-block: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* text-align: center; */
+}
+
+.container-card {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin-inline: 20px;
+    /* max-width: 900px; */
+    /* justify-content: space-between; */
+    /* align-items: center; */
+    /* display: grid; */
+    /* grid-template-columns: repeat(4fr, 1); */
+}
+
+.card {
+    background-color: #ffbbbb;
+    padding-inline: 40px;
+    padding-block: 20px;
+    border-radius: 20px;
+    transition: all;
+    width: 100%;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 5px 15px rgb(247, 194, 194);
+    color: rgb(241, 241, 241);
+}
+
+/* section 3 */
+.s-3 {
+    height: auto;
+    background-color: #ffbbbb;
+}
+
+.card-a {
+    padding-block: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* text-align: center; */
+}
+
+.container-alamat {
+    /* margin: 20px; */
+    /* width: 100%; */
+    /* padding: 40px; */
+    margin-inline: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.alamat-card {
+    background-color: rgb(255, 114, 114);
+    width: 100%;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.alamat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 5px 15px rgb(247, 194, 194);
+    color: rgb(241, 241, 241);
+}
+
+/* section 4 */
+.s-4 {
+    background: linear-gradient(rgba(255, 192, 203, 0.205), rgba(0, 0, 0, 0.603)), url("https://i.pinimg.com/1200x/10/44/3c/10443cf8d294d25c540d95e849728f75.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+#alasan .container-akun {
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#alasan .teks {
+    align-items: center;
+    text-align: center;
+}
+
+/* akun */
+#alasan .akun {
+    display: flex;
+    /* flex-direction: column; */
+    /* background-color: rgb(218, 80, 80);
+    padding: 50px; */
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    /* padding-top: 80px; */
+    margin-inline-start: 40px;
+}
+
+#alasan .akun .pp {
+    background: rgb(253, 182, 182);
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    /* font-size: 20px; */
+}
+
+#alasan .akun-text {
+    padding: 12px;
+    border-radius: 20px;
+}
+
+#alasan .akun-head {
+    font-size: 30px;
+}
+
+#alasan .akun-p {
+    font-size: 25px;
+}
+
+footer {
+    background-color: pink;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
